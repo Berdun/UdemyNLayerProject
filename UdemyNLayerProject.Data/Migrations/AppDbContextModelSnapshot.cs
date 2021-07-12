@@ -54,6 +54,24 @@ namespace UdemyNLayerProject.Data.Migrations
                         });
                 });
 
+            modelBuilder.Entity("UdemyNLayerProject.Core.Models.Person", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int")
+                        .HasAnnotation("SqlServer:ValueGenerationStrategy", SqlServerValueGenerationStrategy.IdentityColumn);
+
+                    b.Property<string>("Name")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("SureName")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Persons");
+                });
+
             modelBuilder.Entity("UdemyNLayerProject.Core.Models.Product", b =>
                 {
                     b.Property<int>("Id")
