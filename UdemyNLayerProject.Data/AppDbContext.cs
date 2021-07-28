@@ -22,11 +22,13 @@ namespace UdemyNLayerProject.Data
 
       protected override void OnModelCreating(ModelBuilder modelBuilder)
       {
-         modelBuilder.ApplyConfiguration(new ProductConfiguration());
-         modelBuilder.ApplyConfiguration(new CategoryConfiguration());
+         modelBuilder.ApplyConfigurationsFromAssembly(GetType().Assembly);
+         base.OnModelCreating(modelBuilder);
+         //modelBuilder.ApplyConfiguration(new ProductConfiguration());
+         //modelBuilder.ApplyConfiguration(new CategoryConfiguration());
 
-         modelBuilder.ApplyConfiguration(new ProductSeed(new int[] { 1, 2 }));
-         modelBuilder.ApplyConfiguration(new CategorySeed(new int[] { 1, 2 }));
+         //modelBuilder.ApplyConfiguration(new ProductSeed(new int[] { 1, 2 }));
+         //modelBuilder.ApplyConfiguration(new CategorySeed(new int[] { 1, 2 }));
 
 
 

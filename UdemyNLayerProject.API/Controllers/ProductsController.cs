@@ -27,9 +27,7 @@ namespace UdemyNLayerProject.API.Controllers
 
       [HttpGet]
       public async Task<IActionResult> GetAll()
-      {
-         throw new Exception("Tüm dataları çekerken bir hata meydana geldi");
-
+      { 
          var products = await _productService.GetAllAsync();
          return Ok(_mapper.Map<IEnumerable<ProductDto>>(products));
       }

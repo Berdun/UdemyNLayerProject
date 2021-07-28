@@ -4,15 +4,15 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-using UdemyNLayerProject.Core.Services;
+using UdemyNLayerProject.Web.ApiServices;
 using UdemyNLayerProject.Web.DTO;
 
 namespace UdemyNLayerProject.Web.Filters
 {   
    public class NotFoundFilter:ActionFilterAttribute
    {
-      private readonly ICategoryService _categoryService;      
-      public NotFoundFilter(ICategoryService categoryService)
+      private readonly CategoryApiService _categoryService;      
+      public NotFoundFilter(CategoryApiService categoryService)
       {
          _categoryService = categoryService;
       }

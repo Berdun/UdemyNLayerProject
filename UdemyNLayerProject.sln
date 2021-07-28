@@ -11,7 +11,9 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UdemyNLayerProject.Data", "
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UdemyNLayerProject.Service", "UdemyNLayerProject.Service\UdemyNLayerProject.Service.csproj", "{28E9E221-4442-428E-BE15-4E6ECFB10EFC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UdemyNLayerProject.Web", "UdemyNLayerProject.Web\UdemyNLayerProject.Web.csproj", "{55923241-D5E8-458C-BED1-5D7EF52924D2}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UdemyNLayerProject.Web", "UdemyNLayerProject.Web\UdemyNLayerProject.Web.csproj", "{55923241-D5E8-458C-BED1-5D7EF52924D2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UdemyNLayerProject.WinFormUI", "UdemyNLayerProject.WinFormUI\UdemyNLayerProject.WinFormUI.csproj", "{DF3A89C4-86D4-4A28-A1EC-13C9F948CEC4}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -39,6 +41,10 @@ Global
 		{55923241-D5E8-458C-BED1-5D7EF52924D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{55923241-D5E8-458C-BED1-5D7EF52924D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{55923241-D5E8-458C-BED1-5D7EF52924D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF3A89C4-86D4-4A28-A1EC-13C9F948CEC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF3A89C4-86D4-4A28-A1EC-13C9F948CEC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF3A89C4-86D4-4A28-A1EC-13C9F948CEC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF3A89C4-86D4-4A28-A1EC-13C9F948CEC4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

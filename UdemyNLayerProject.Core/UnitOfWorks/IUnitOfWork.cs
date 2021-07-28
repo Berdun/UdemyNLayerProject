@@ -12,10 +12,7 @@ namespace UdemyNLayerProject.Core.UnitOfWorks
         IProductRepository Products { get; }
         ICategoryRepository Categories { get; }
 
-
         Task CommitAsync();
-
         void Commit();
-
     }
 }

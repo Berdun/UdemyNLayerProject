@@ -74,6 +74,7 @@ namespace UdemyNLayerProject.Service.Services
       public async Task<IEnumerable<TEntity>> Where(Expression<Func<TEntity, bool>> predIcate)
       {
          return await _repository.Where(predIcate);
-      }
+      }     
+
    }
 }

@@ -67,9 +67,5 @@ namespace UdemyNLayerProject.API.Controllers
          _categoryService.Remove(entity);
          return NoContent();
       }
-
-     
-
-
    }
 }

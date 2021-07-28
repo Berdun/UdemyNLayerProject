@@ -22,7 +22,7 @@ namespace UdemyNLayerProject.Data.UnitOfWorks
 
         public IProductRepository Products => _productRepository = _productRepository??new ProductRepository(_context);
 
-        public ICategoryRepository Categories => _categoryRepository = _categoryRepository??new CategoryRepository(_context);
+        public ICategoryRepository Categories => new CategoryRepository(_context);
 
         public void Commit()
         {

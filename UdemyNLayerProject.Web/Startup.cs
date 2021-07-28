@@ -1,7 +1,6 @@
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.HttpsPolicy;
-using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
@@ -9,14 +8,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-
-using UdemyNLayerProject.Core.Repositories;
-using UdemyNLayerProject.Core.Services;
-using UdemyNLayerProject.Core.UnitOfWorks;
-using UdemyNLayerProject.Data;
-using UdemyNLayerProject.Data.Repositories;
-using UdemyNLayerProject.Data.UnitOfWorks;
-using UdemyNLayerProject.Service.Services;
+using UdemyNLayerProject.Web.ApiServices;
 using UdemyNLayerProject.Web.Filters;
 
 namespace UdemyNLayerProject.Web
@@ -33,23 +25,15 @@ namespace UdemyNLayerProject.Web
       // This method gets called by the runtime. Use this method to add services to the container.
       public void ConfigureServices(IServiceCollection services)
       {
+
+         services.AddHttpClient<CategoryApiService>(options =>
+         {
+            options.BaseAddress = new Uri(Configuration["baseUrl"]);
+         });
+
          services.AddAutoMapper(typeof(Startup));
          services.AddScoped<NotFoundFilter>();
-         services.AddScoped(typeof(IRepository<>), typeof(Repository<>)); /* Eðersen IRepository<> interface ile ile karþýlaþýrsan bunu git Repository<> Sýnýfýndan al nesne örneði oluþtur ve IRepository e ata demiþ oluyoruyz*/
-         services.AddScoped(typeof(IService<>), typeof(Service.Services.Service<>));
-         services.AddScoped<ICategoryService, CategoryService>();
-         services.AddScoped<IProductService, ProductService>();
-         services.AddScoped<IUnitOfWork, UnitOfWork>();
-
-         ///SONRADAN EKLEMELERÝMÝZ
-         services.AddDbContext<AppDbContext>(options =>
-         {
-            options.UseSqlServer(Configuration.GetConnectionString("SqlConStr").ToString(),
-               o =>
-               {
-                  o.MigrationsAssembly("UdemyNLayerProject.Data");
-               });
-         });
+      
          services.AddControllersWithViews();
       }
 
