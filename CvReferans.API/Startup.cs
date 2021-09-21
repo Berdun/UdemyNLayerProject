@@ -40,8 +40,6 @@ namespace CvReferans.API
       public void ConfigureServices(IServiceCollection services)
       {
 
-         
-
          services.AddAutoMapper(typeof(Startup));
          services.AddScoped<NotFoundFilter>();
          services.AddScoped(typeof(IRepository<>), typeof(Repository<>)); /* Eðersen IRepository<> interface ile ile karþýlaþýrsan bunu git Repository<> Sýnýfýndan al nesne örneði oluþtur ve IRepository e ata demiþ oluyoruyz*/

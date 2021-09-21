@@ -15,6 +15,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CvReferans.Web", "CvReferan
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CvReferans.WinFormUI", "CvReferans.WinFormUI\CvReferans.WinFormUI.csproj", "{DF3A89C4-86D4-4A28-A1EC-13C9F948CEC4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CvReferans.WebWithoutAPI", "CvReferans.WebWithoutAPI\CvReferans.WebWithoutAPI.csproj", "{62AD6AAC-752A-4DDA-A566-331B0DAF440E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -45,6 +47,10 @@ Global
 		{DF3A89C4-86D4-4A28-A1EC-13C9F948CEC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DF3A89C4-86D4-4A28-A1EC-13C9F948CEC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DF3A89C4-86D4-4A28-A1EC-13C9F948CEC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62AD6AAC-752A-4DDA-A566-331B0DAF440E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62AD6AAC-752A-4DDA-A566-331B0DAF440E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62AD6AAC-752A-4DDA-A566-331B0DAF440E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62AD6AAC-752A-4DDA-A566-331B0DAF440E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
